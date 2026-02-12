@@ -1,67 +1,121 @@
----
-contact_image: /uploads/05d398e2-06fb-4e3a-83f6-c3ad039e7379.png
-contact_image_alt: L.L.C.
----
-![]()
-
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Contact - Euphratica Strategy</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Euphratica Strategy</title>
+<meta name="description" content="Get in touch with Euphratica Strategy to discuss quantitative research and predictive analytics.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Contact</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Research &amp; Innovation</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-  <main>
-    <section>
-      <h2>Leadership Team</h2>
-      <div class="team-member">
-        <h3>Miette.I.Kealey</h3>
-        <p>
-          <strong>Chairwoman, Head of Human Resources, Co-founder</strong><br>
-          B.A. in Psychology
-        </p>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-mark"><span class="e-letter">E</span><span class="s-letter">S</span></div>
+    <span class="nav-logo-text">Euphratica Strategy</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="research.html">Research</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</div>
+
+<div class="page-header">
+  <p class="section-eyebrow">Get in Touch</p>
+  <h1 class="section-title">Contact Us</h1>
+  <div class="section-line"></div>
+  <p class="section-text mx-auto text-center">We welcome inquiries from institutions and professionals interested in our research and quantitative models.</p>
+</div>
+
+<section class="section-deeper">
+  <div class="container grid-2col" style="max-width:1000px">
+
+    <div class="reveal">
+      <p class="section-eyebrow">Reach Us</p>
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="section-line"></div>
+      <p class="section-text" style="max-width:100%;margin-bottom:40px">Whether you have questions about our research, want to discuss a potential collaboration, or simply want to learn more about our work — we're here to help.</p>
+      <div style="margin-bottom:32px">
+        <p class="contact-label">Email</p>
+        <a href="mailto:euphraticastrategy@gmail.com" class="contact-value" style="font-size:18px">euphraticastrategy@gmail.com</a>
       </div>
-      <div class="team-member">
-        <h3>Yanglin Elliot Hu</h3>
-        <p>
-          <strong>Chief Financial Officer, Chief Technology Officer, Co-founder</strong><br>
-          B.A. in Quantitative Finance<br>
-          B.A. in Computational Linguistics
-        </p>
+      <div style="margin-bottom:32px">
+        <p class="contact-label">Telephone</p>
+        <a href="tel:2152902007" class="contact-value" style="font-size:18px">215-290-2007</a>
       </div>
-    </section>
+      <div>
+        <p class="contact-label">Alternate</p>
+        <a href="tel:8315152666" class="contact-value" style="font-size:18px">831-515-2666</a>
+      </div>
+    </div>
 
-```
+    <div class="reveal">
+      <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="display:none"><input name="bot-field"></p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@company.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="general">General Inquiry</option>
+            <option value="research">Research Collaboration</option>
+            <option value="equity">Equity Analytics</option>
+            <option value="realestate">Real Estate Models</option>
+            <option value="quant">Quant Frameworks</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="Tell us about your inquiry..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="cursor:pointer;width:100%;text-align:center;font-family:'Cormorant Garamond',serif">Send Message</button>
+      </form>
+    </div>
 
-```
+  </div>
+</section>
 
-  </main>
+<div class="disclaimer reveal">
+  <p>Euphratica Strategy operates solely as a research and development entity. We do not provide investment advisory services or engage in securities trading.</p>
+</div>
 
-Contact Information
+<footer>
+  <span class="footer-brand">© 2025 Euphratica Strategy</span>
+  <span class="footer-tagline">Quantitative Research & Predictive Analytics</span>
+  <ul class="footer-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</footer>
 
-Phone:  +1 (215) 2902007
-
-Email:  EuphraticaStrategy@gmail.com
-
-  30 N Gould St, Ste N<br>
-        Sheridan, WY 82801<br>
-        Sheridan County, USA
-
-  <footer>
-    <p>&copy; 2025 Euphratica Strategy. All rights reserved.</p>
-  </footer>
+<script src="main.js"></script>
 </body>
 </html>
