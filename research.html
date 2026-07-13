@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research — Euphratica Strategy</title>
-<meta name="description" content="Explore Euphratica Strategy's research projects in quantitative finance, pattern recognition, and predictive analytics.">
+<title>Research Ledger — Euphratica Strategy</title>
+<meta name="description" content="The complete Euphratica Strategy research ledger: live systems, forward tests, shipped frameworks — and the retired programs and null results, published as a matter of record.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,7 @@
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="services.html">Capabilities</a></li>
     <li><a href="research.html" class="active">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
@@ -31,90 +31,170 @@
   <ul>
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="services.html">Capabilities</a></li>
     <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </div>
 
 <div class="page-header">
-  <p class="section-eyebrow">Our Work</p>
-  <h1 class="section-title">Research & Projects</h1>
-  <div class="section-line"></div>
-  <p class="section-text mx-auto text-center">An overview of our ongoing and completed research initiatives in quantitative financial analysis.</p>
+  <p class="section-eyebrow">A Matter of Record</p>
+  <h1 class="section-title">The Research Ledger</h1>
+  <div class="section-line" style="margin:0 auto 28px"></div>
+  <p class="section-text mx-auto text-center">Every program we have built — live, locked, shipped, retired, or null. Entries are never removed. Figures are from simulated backtests or unfunded paper forward tests, stated as such.</p>
+  <div class="ledger-legend">
+    <span class="status-tag status-live">Live</span>
+    <span class="status-tag status-forward">Forward Test</span>
+    <span class="status-tag status-shipped">Shipped</span>
+    <span class="status-tag status-inuse">In Use</span>
+    <span class="status-tag status-retired">Retired — Honest Kill</span>
+    <span class="status-tag status-null">Null Result</span>
+  </div>
 </div>
 
 <section class="section-deeper">
-  <div class="container" style="max-width:900px">
+  <div class="container" style="max-width:980px">
     <div class="research-list reveal">
 
       <div class="research-item">
-        <span class="research-date">2025</span>
+        <span class="research-date">2025–26</span>
         <div>
-          <h3 class="research-title">Multi-Timeframe Pattern Recognition in Equity Markets</h3>
-          <p class="research-excerpt">Developing proprietary algorithms that identify recurring price action patterns across multiple timeframes, incorporating volume analysis and market microstructure data to improve signal accuracy.</p>
+          <h3 class="research-title">Euphratica Smart-Money Engine</h3>
+          <p class="research-excerpt">Long-horizon equity research system fusing five alternative-data streams — insider transactions with per-insider FIFO lot tracking, congressional trading with alpha decay, institutional 13F flows, dark-pool activity, and government contracts — into regime-conditional conviction scores across a ~200-name watchlist, with twice-daily automated discovery running in the cloud. A 36-month point-in-time backtest across 22 tickers found BUY-side alpha rising from roughly +1.5% at 30 days to +10.5% at 180 days (simulated), while the SELL side proved anti-predictive in a bull tape — so the live system runs a BUY-only mandate and treats SELL as an exit warning, not a short.</p>
           <span class="research-tag">Equities</span>
-          <span class="research-tag">Machine Learning</span>
+          <span class="research-tag">Alternative Data</span>
+          <span class="research-tag">Live System</span>
         </div>
-        <span class="service-subtitle-text" style="white-space:nowrap">In Progress</span>
+        <div class="research-meta">
+          <span class="status-tag status-live">Live</span>
+          <span class="research-stat">BUY alpha +1.5% → +10.5% by horizon, simulated</span>
+        </div>
       </div>
 
       <div class="research-item">
-        <span class="research-date">2025</span>
+        <span class="research-date">2026</span>
         <div>
-          <h3 class="research-title">Real Estate Cycle Prediction Framework</h3>
-          <p class="research-excerpt">Building predictive models for residential and commercial real estate market cycles using macroeconomic indicators, demographic trends, and historical pricing data across major metropolitan areas.</p>
+          <h3 class="research-title">Beta — Absolute Valuation Layer</h3>
+          <p class="research-excerpt">An asset-first valuation ladder that anchors every smart-money verdict to what the business is worth, not just who is buying it. Thresholds were frozen by pre-declaration and calibrated on synthetic and archetype cases before touching live data — passing 9 of 9 with zero amendments. In backtest, replacing the capital-evidence slot with the valuation anchor tripled the rank information coefficient, from 0.030 to 0.092.</p>
+          <span class="research-tag">Valuation</span>
+          <span class="research-tag">Calibration</span>
+        </div>
+        <div class="research-meta">
+          <span class="status-tag status-shipped">Shipped</span>
+          <span class="research-stat">Rank IC 0.030 → 0.092, backtest</span>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <span class="research-date">2026</span>
+        <div>
+          <h3 class="research-title">Program R1 — Cross-Sectional Multi-Factor Equity</h3>
+          <p class="research-excerpt">An institutional-process factor program: point-in-time construction, a locked 50/50 blend of two factor combinations, and a 63-day rebalance cadence. Out-of-sample evaluation produced t = +1.87, robust across a 3×3 parameter sweep, with near-zero market beta by construction. The signal source was locked at evaluation — no post-hoc tuning — and the program has run in an unfunded forward paper ledger since May 2026.</p>
+          <span class="research-tag">Multi-Factor</span>
+          <span class="research-tag">Portfolio Construction</span>
+        </div>
+        <div class="research-meta">
+          <span class="status-tag status-forward">Forward Test</span>
+          <span class="research-stat">OOS t = +1.87 · β ≈ −0.1 · paper ledger</span>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <span class="research-date">2026</span>
+        <div>
+          <h3 class="research-title">Validation Toolkit</h3>
+          <p class="research-excerpt">The gauntlet every program passes through: purged and embargoed cross-validation, combinatorial purged cross-validation (CPCV), probability of backtest overfitting (PBO), deflated Sharpe ratios, hierarchical risk parity allocation, and hidden-Markov regime detection. Built once, applied uniformly — it has both certified programs forward and killed them.</p>
+          <span class="research-tag">Methodology</span>
+          <span class="research-tag">Statistics</span>
+        </div>
+        <div class="research-meta">
+          <span class="status-tag status-inuse">In Use</span>
+          <span class="research-stat">Applied to every entry in this ledger</span>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <span class="research-date">2025–26</span>
+        <div>
+          <h3 class="research-title">LOKI — Signal Engine &amp; Execution Infrastructure</h3>
+          <p class="research-excerpt">Our first full trading system: a short- and medium-term signal stack with regime awareness, shadow-trade experimentation, champion–challenger A/B testing, and 24/7 cloud execution. When the signal stack was held to combinatorial purged cross-validation, it was underwater in 43% of paths with a deflated Sharpe near zero. The signal was retired on that evidence; the execution and telemetry infrastructure was retained and now serves Program R1. The system that taught us to kill systems.</p>
+          <span class="research-tag">Signals</span>
+          <span class="research-tag">Execution</span>
+        </div>
+        <div class="research-meta">
+          <span class="status-tag status-retired">Retired — Honest Kill</span>
+          <span class="research-stat">CPCV: 43% of paths underwater · DSR ≈ 0</span>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <span class="research-date">2026</span>
+        <div>
+          <h3 class="research-title">S1 — Crypto Carry Sleeve</h3>
+          <p class="research-excerpt">A funding-rate carry strategy evaluated against a gate pre-declared before any data was pulled. The result: deflated Sharpe of 0.00, one-third of combinatorial validation paths underwater, and 76% of simulated PnL concentrated in a single calendar year. The gate failed exactly as written; no threshold was adjusted afterward. Shelved — any revisit requires a fresh pre-declaration.</p>
+          <span class="research-tag">Crypto</span>
+          <span class="research-tag">Pre-Declaration</span>
+        </div>
+        <div class="research-meta">
+          <span class="status-tag status-null">Null Result</span>
+          <span class="research-stat">DSR 0.00 · gate failed as declared</span>
+        </div>
+      </div>
+
+      <div class="research-item">
+        <span class="research-date">2025–26</span>
+        <div>
+          <h3 class="research-title">Hestia — Real-Estate Disclosure Analytics</h3>
+          <p class="research-excerpt">A property-disclosure analyzer that reads inspection and disclosure documents, extracts defect evidence, and simulates repair-budget distributions by Monte Carlo — with copula-based tail dependence so correlated failures compound the way they do in real houses. Coverage-scored honesty gates widen the reported uncertainty when the documents are too thin to support precision, rather than faking confidence.</p>
           <span class="research-tag">Real Estate</span>
-          <span class="research-tag">Predictive Analytics</span>
+          <span class="research-tag">Risk Simulation</span>
         </div>
-        <span class="service-subtitle-text" style="white-space:nowrap">In Progress</span>
+        <div class="research-meta">
+          <span class="status-tag status-shipped">Shipped</span>
+          <span class="research-stat">Monte Carlo budgets with tail dependence</span>
+        </div>
       </div>
 
       <div class="research-item">
-        <span class="research-date">2024</span>
+        <span class="research-date">2026</span>
         <div>
-          <h3 class="research-title">Forex Correlation Analysis & Signal Detection</h3>
-          <p class="research-excerpt">Analyzing cross-currency correlations and developing statistical models for identifying high-probability trading signals in major and minor forex pairs under varying market regimes.</p>
-          <span class="research-tag">Forex</span>
-          <span class="research-tag">Statistical Analysis</span>
+          <h3 class="research-title">Research Automation &amp; Delivery</h3>
+          <p class="research-excerpt">The connective tissue of the program: cloud systems running around the clock — twice-daily market briefings generated pre-open and post-close, automated portfolio telemetry, discovery scans, and a bilingual English–Chinese research desk producing evidence-cited reports with explicit bull and bear cases and pre-registered kill-triggers on every thesis.</p>
+          <span class="research-tag">Automation</span>
+          <span class="research-tag">Bilingual Research</span>
         </div>
-        <span class="service-subtitle-text" style="white-space:nowrap">Completed</span>
-      </div>
-
-      <div class="research-item">
-        <span class="research-date">2024</span>
-        <div>
-          <h3 class="research-title">Risk-Adjusted Portfolio Optimization Model</h3>
-          <p class="research-excerpt">Custom quantitative framework for multi-asset portfolio optimization that dynamically adjusts allocation based on real-time risk metrics, volatility surfaces, and correlation regime changes.</p>
-          <span class="research-tag">Quant Finance</span>
-          <span class="research-tag">Risk Management</span>
+        <div class="research-meta">
+          <span class="status-tag status-live">Live</span>
+          <span class="research-stat">2 briefings daily · EN / 中文 reports</span>
         </div>
-        <span class="service-subtitle-text" style="white-space:nowrap">Completed</span>
       </div>
 
     </div>
+
+    <p class="footnote text-center reveal" style="margin-top:56px">All figures above derive from simulated backtests or unfunded paper forward tests and are shown for methodological transparency. Nothing here is investment advice or a solicitation. LOKI and Euphratica are registered with the U.S. Copyright Office (2026).</p>
   </div>
 </section>
 
 <section class="section-dark text-center" style="padding:100px 60px">
   <div class="container reveal">
-    <h2 class="section-title">Interested in Our Research?</h2>
+    <h2 class="section-title">Questions About the Ledger?</h2>
     <div class="section-line mx-auto"></div>
-    <p class="section-text mx-auto text-center" style="margin-bottom:40px">We welcome inquiries from institutions and professionals interested in our methodologies and findings.</p>
+    <p class="section-text mx-auto text-center" style="margin-bottom:40px">We welcome methodological questions from institutions, researchers, and practitioners — including the hard ones about the entries that failed.</p>
     <a href="contact.html" class="btn-primary">Contact Us</a>
   </div>
 </section>
 
 <div class="disclaimer reveal">
-  <p>Euphratica Strategy operates solely as a research and development entity. We do not provide investment advisory services or engage in securities trading.</p>
+  <p>Euphratica Strategy operates solely as a research and development entity. We do not provide investment advice, advisory services, or engage in securities trading for others. Simulated and paper results do not represent actual trading and do not predict future performance.</p>
 </div>
 
 <footer>
-  <span class="footer-brand">© 2025 Euphratica Strategy</span>
-  <span class="footer-tagline">Quantitative Research & Predictive Analytics</span>
+  <span class="footer-brand">© 2026 Euphratica Strategy</span>
+  <span class="footer-tagline">Independent Quantitative Research</span>
   <ul class="footer-links">
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="services.html">Capabilities</a></li>
+    <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </footer>

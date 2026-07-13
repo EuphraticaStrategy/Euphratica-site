@@ -754,3 +754,191 @@ footer {
   .hero-content { padding: 0 20px; }
   .service-card { padding: 40px 28px; }
 }
+
+/* ===================================================================
+   2026-07 REDESIGN ADDITIONS
+   =================================================================== */
+
+/* ===== STAT STRIP (hero / section) ===== */
+.stat-strip {
+  display: flex;
+  justify-content: center;
+  gap: 72px;
+  margin-top: 72px;
+  flex-wrap: wrap;
+  animation: fadeUp 1.2s ease-out 1s both;
+}
+.stat-item { text-align: center; }
+.stat-value {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 34px;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 6px;
+}
+.stat-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ===== STATUS TAGS ===== */
+.status-tag {
+  display: inline-block;
+  padding: 5px 14px;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  border: 1px solid var(--line);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+.status-live     { border-color: rgba(126,190,140,0.4); color: #9CCBA8; }
+.status-forward  { border-color: rgba(212,184,122,0.45); color: var(--gold); }
+.status-shipped  { border-color: rgba(150,170,220,0.35); color: #A8B8DC; }
+.status-retired  { border-color: rgba(200,120,110,0.4); color: #CE9B93; }
+.status-null     { border-color: rgba(160,150,140,0.4); color: var(--text-secondary); }
+.status-inuse    { border-color: rgba(126,190,140,0.3); color: #8FB89A; }
+
+/* ===== RESEARCH LEDGER ENHANCEMENTS ===== */
+.research-item .research-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+.research-stat {
+  font-size: 13px;
+  color: var(--gold-dim);
+  letter-spacing: 0.5px;
+  text-align: right;
+  max-width: 180px;
+  line-height: 1.5;
+}
+.ledger-intro {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+.ledger-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+
+/* ===== PRINCIPLES ===== */
+.principles { max-width: 800px; margin: 60px auto 0; }
+.principle {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 28px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+.principle:last-child { border-bottom: none; }
+.principle-num {
+  font-family: 'Libre Baskerville', serif;
+  font-style: italic;
+  font-size: 22px;
+  color: var(--gold-dim);
+  padding-top: 2px;
+}
+.principle h4 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+.principle p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+
+/* ===== NULL RESULT CARDS ===== */
+.null-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  margin-top: 64px;
+}
+.null-card {
+  background: var(--navy-light);
+  padding: 44px 40px;
+  border-top: 1px solid rgba(200,120,110,0.25);
+}
+.null-card .null-kicker {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #CE9B93;
+  margin-bottom: 18px;
+}
+.null-card h3 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+.null-card p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+.null-card .null-verdict {
+  margin-top: 20px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+}
+
+/* ===== METHOD SCHEMATICS (honest diagrams, not fake data) ===== */
+.schematic {
+  border: 1px solid var(--line);
+  padding: 36px 32px 28px;
+  position: relative;
+  background: var(--navy);
+}
+.schematic svg { width: 100%; height: auto; display: block; }
+.schematic-label {
+  margin-top: 20px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ===== INLINE METRIC EMPHASIS ===== */
+.metric { color: var(--gold); font-style: normal; }
+.footnote {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-style: italic;
+  line-height: 1.7;
+}
+
+/* ===== 4-COLUMN DOMAIN GRID ===== */
+.services-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1100px) {
+  .services-grid.cols-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== RESPONSIVE FOR ADDITIONS ===== */
+@media (max-width: 900px) {
+  .services-grid.cols-4 { grid-template-columns: 1fr; }
+  .stat-strip { gap: 36px; margin-top: 52px; }
+  .stat-value { font-size: 28px; }
+  .null-cards { grid-template-columns: 1fr; }
+  .research-item .research-meta { align-items: flex-start; }
+  .research-stat { text-align: left; max-width: none; }
+  .principle { grid-template-columns: 44px 1fr; gap: 18px; }
+}

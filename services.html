@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Services — Euphratica Strategy</title>
-<meta name="description" content="Explore Euphratica Strategy's quantitative finance research services: equity analytics, real estate models, and custom quant frameworks.">
+<title>Capabilities — Euphratica Strategy</title>
+<meta name="description" content="Euphratica Strategy's research capabilities: smart-money equity signals, systematic multi-factor portfolios, real-asset risk analytics, and always-on research automation.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,7 @@
   <ul class="nav-links">
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="services.html" class="active">Capabilities</a></li>
     <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
@@ -31,131 +31,181 @@
   <ul>
     <li><a href="index.html">Home</a></li>
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="services.html">Capabilities</a></li>
     <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </div>
 
 <div class="page-header">
-  <p class="section-eyebrow">Our Expertise</p>
-  <h1 class="section-title">Quantitative Finance Solutions</h1>
-  <div class="section-line"></div>
-  <p class="section-text mx-auto text-center">We develop tailored strategies and mathematical models for financial markets, combining rigorous analytics with innovative approaches to pattern recognition.</p>
+  <p class="section-eyebrow">What We Build</p>
+  <h1 class="section-title">Capabilities</h1>
+  <div class="section-line" style="margin:0 auto 28px"></div>
+  <p class="section-text mx-auto text-center">Four research domains, all running as working software under the same validation standard. The diagrams on this page are schematics of our methods — we don't decorate with invented data.</p>
 </div>
 
-<!-- SERVICE 1 -->
+<!-- CAPABILITY 1: SMART MONEY -->
 <section class="section-deeper">
   <div class="container grid-2col">
     <div class="reveal">
-      <p class="section-eyebrow">Service 01</p>
-      <h2 class="section-title">Equity Pattern Analytics</h2>
+      <p class="section-eyebrow">Capability 01</p>
+      <h2 class="section-title">Smart-Money Equity Signals</h2>
       <div class="section-line"></div>
-      <p class="section-text" style="max-width:100%">Our team develops sophisticated stock market models that analyze trends, price action patterns, and statistical anomalies across global equity markets. We utilize advanced machine learning techniques and proprietary algorithms to identify complex patterns within vast datasets.</p>
+      <p class="section-text" style="max-width:100%">Five alternative-data streams — insider transactions, congressional trading, institutional 13F flows, dark-pool activity, and government contracts — fused into a single conviction score per name. The fusion is regime-conditional: our own event-study work showed insider buying is predictive in bear and recovery tapes and roughly worthless in momentum bulls, so the weights know what tape they're in.</p>
       <br>
-      <p class="section-text" style="max-width:100%">Our models are rigorously backtested against historical data to ensure reliability and accuracy, providing robust analytical frameworks for understanding market dynamics.</p>
-      <a href="contact.html" class="btn-text">Discuss This Service →</a>
+      <p class="section-text" style="max-width:100%">Every score is anchored by an absolute-valuation layer with pre-declared, frozen thresholds — so a stock the smart money loves still has to be worth owning at its price. Signals carry provenance: age, staleness penalties, and source, on every field.</p>
+      <a href="research.html" class="btn-text">See It in the Ledger →</a>
     </div>
     <div class="about-visual reveal" style="height:400px">
-      <div class="about-graphic">
-        <div class="about-graphic-inner">
-          <div class="bar" style="height:45%"></div><div class="bar" style="height:62%"></div>
-          <div class="bar" style="height:38%"></div><div class="bar" style="height:78%"></div>
-          <div class="bar" style="height:55%"></div><div class="bar" style="height:82%"></div>
-          <div class="bar" style="height:70%"></div><div class="bar" style="height:58%"></div>
-          <div class="bar" style="height:88%"></div><div class="bar" style="height:65%"></div>
-          <div class="bar" style="height:92%"></div><div class="bar" style="height:72%"></div>
-          <div class="bar" style="height:60%"></div><div class="bar" style="height:85%"></div>
-          <div class="bar" style="height:50%"></div><div class="bar" style="height:76%"></div>
-        </div>
-        <div class="about-graphic-overlay"></div>
-        <span class="about-graphic-label">Equity Model — Signal Detection</span>
+      <div class="schematic" style="height:100%;display:flex;flex-direction:column;justify-content:center">
+        <svg viewBox="0 0 440 220" role="img" aria-label="Schematic of the signal fusion pipeline: five data streams flow through a regime-conditional weighting stage and a valuation anchor into one conviction score">
+          <g font-family="Georgia, serif" font-size="10" fill="#9A917E" letter-spacing="1">
+            <text x="8" y="28">INSIDER</text>
+            <text x="8" y="66">CONGRESS</text>
+            <text x="8" y="104">13F FLOWS</text>
+            <text x="8" y="142">DARK POOL</text>
+            <text x="8" y="180">GOV CONTRACTS</text>
+          </g>
+          <g stroke="#D4B87A" stroke-width="0.75" opacity="0.45" fill="none">
+            <path d="M110 24 C 160 24, 160 100, 205 100"/>
+            <path d="M110 62 C 160 62, 160 100, 205 100"/>
+            <path d="M110 100 L 205 100"/>
+            <path d="M110 138 C 160 138, 160 100, 205 100"/>
+            <path d="M110 176 C 160 176, 160 100, 205 100"/>
+          </g>
+          <rect x="205" y="72" width="96" height="56" fill="none" stroke="#D4B87A" stroke-opacity="0.5" stroke-width="0.75"/>
+          <text x="253" y="96" font-family="Georgia, serif" font-size="10" fill="#D4B87A" text-anchor="middle" letter-spacing="1">REGIME-AWARE</text>
+          <text x="253" y="112" font-family="Georgia, serif" font-size="10" fill="#D4B87A" text-anchor="middle" letter-spacing="1">FUSION</text>
+          <path d="M301 100 L 340 100" stroke="#D4B87A" stroke-width="0.75" opacity="0.45"/>
+          <rect x="340" y="80" width="92" height="40" fill="rgba(212,184,122,0.12)" stroke="#D4B87A" stroke-opacity="0.6" stroke-width="0.75"/>
+          <text x="386" y="104" font-family="Georgia, serif" font-size="10" fill="#E8CFA0" text-anchor="middle" letter-spacing="1">CONVICTION</text>
+          <path d="M253 128 L 253 168 L 340 168" stroke="#D4B87A" stroke-width="0.75" opacity="0.3" fill="none" stroke-dasharray="3 3"/>
+          <text x="253" y="186" font-family="Georgia, serif" font-size="9" fill="#6B6358" text-anchor="middle" letter-spacing="1">VALUATION ANCHOR — FROZEN THRESHOLDS</text>
+        </svg>
+        <span class="schematic-label">Schematic — Signal Fusion Pipeline</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- SERVICE 2 -->
+<!-- CAPABILITY 2: SYSTEMATIC PORTFOLIOS -->
 <section class="section-dark">
   <div class="container grid-2col">
     <div class="about-visual reveal" style="height:400px">
-      <div class="about-graphic">
-        <div class="about-graphic-inner" style="gap:8px">
-          <div class="bar" style="height:60%;opacity:0.2;width:40px"></div>
-          <div class="bar" style="height:72%;opacity:0.25;width:40px"></div>
-          <div class="bar" style="height:55%;opacity:0.2;width:40px"></div>
-          <div class="bar" style="height:80%;opacity:0.3;width:40px"></div>
-          <div class="bar" style="height:65%;opacity:0.22;width:40px"></div>
-          <div class="bar" style="height:90%;opacity:0.35;width:40px"></div>
-          <div class="bar" style="height:75%;opacity:0.28;width:40px"></div>
-          <div class="bar" style="height:85%;opacity:0.32;width:40px"></div>
-        </div>
-        <div class="about-graphic-overlay"></div>
-        <span class="about-graphic-label">Real Estate — Cycle Analysis</span>
+      <div class="schematic" style="height:100%;display:flex;flex-direction:column;justify-content:center">
+        <svg viewBox="0 0 440 200" role="img" aria-label="Schematic of the program lifecycle: research, lock, out-of-sample evaluation, then forward paper ledger with kill-triggers">
+          <line x1="20" y1="100" x2="420" y2="100" stroke="#D4B87A" stroke-width="0.75" opacity="0.3"/>
+          <g>
+            <circle cx="60" cy="100" r="5" fill="none" stroke="#D4B87A" stroke-opacity="0.6"/>
+            <text x="60" y="70" font-family="Georgia, serif" font-size="10" fill="#9A917E" text-anchor="middle" letter-spacing="1">RESEARCH</text>
+            <text x="60" y="136" font-family="Georgia, serif" font-size="9" fill="#6B6358" text-anchor="middle">point-in-time</text>
+          </g>
+          <g>
+            <circle cx="165" cy="100" r="5" fill="#D4B87A" opacity="0.8"/>
+            <text x="165" y="70" font-family="Georgia, serif" font-size="10" fill="#E8CFA0" text-anchor="middle" letter-spacing="1">LOCK</text>
+            <text x="165" y="136" font-family="Georgia, serif" font-size="9" fill="#6B6358" text-anchor="middle">no further tuning</text>
+          </g>
+          <g>
+            <circle cx="275" cy="100" r="5" fill="none" stroke="#D4B87A" stroke-opacity="0.6"/>
+            <text x="275" y="70" font-family="Georgia, serif" font-size="10" fill="#9A917E" text-anchor="middle" letter-spacing="1">OUT-OF-SAMPLE</text>
+            <text x="275" y="136" font-family="Georgia, serif" font-size="9" fill="#6B6358" text-anchor="middle">evaluated once</text>
+          </g>
+          <g>
+            <circle cx="385" cy="100" r="5" fill="none" stroke="#D4B87A" stroke-opacity="0.6"/>
+            <text x="385" y="70" font-family="Georgia, serif" font-size="10" fill="#9A917E" text-anchor="middle" letter-spacing="1">PAPER LEDGER</text>
+            <text x="385" y="136" font-family="Georgia, serif" font-size="9" fill="#6B6358" text-anchor="middle">kill-triggers armed</text>
+          </g>
+          <path d="M165 100 L 165 40 L 60 40 L 60 92" stroke="#CE9B93" stroke-width="0.6" opacity="0.5" fill="none" stroke-dasharray="3 3"/>
+          <text x="112" y="30" font-family="Georgia, serif" font-size="9" fill="#CE9B93" text-anchor="middle" letter-spacing="1" opacity="0.8">FAIL → BACK TO RESEARCH, NEW PRE-DECLARATION</text>
+        </svg>
+        <span class="schematic-label">Schematic — Program Lifecycle</span>
       </div>
     </div>
     <div class="reveal">
-      <p class="section-eyebrow">Service 02</p>
-      <h2 class="section-title">Real Estate Predictive Models</h2>
+      <p class="section-eyebrow">Capability 02</p>
+      <h2 class="section-title">Systematic Multi-Factor Portfolios</h2>
       <div class="section-line"></div>
-      <p class="section-text" style="max-width:100%">We provide comprehensive real estate analytics and predictive models that empower strategic decision-making. Our frameworks identify market cycles, valuation patterns, and emerging opportunities across residential, commercial, and mixed-use sectors.</p>
+      <p class="section-text" style="max-width:100%">Cross-sectional equity programs constructed the institutional way: point-in-time data discipline, factor blends locked before out-of-sample evaluation, and a fixed rebalance cadence chosen for turnover economics rather than backtest flattery. Our flagship program R1 holds an out-of-sample t-statistic of +1.87, robust across a 3×3 parameter sweep, with near-zero market beta.</p>
       <br>
-      <p class="section-text" style="max-width:100%">By analyzing historical data, key indicators, and macroeconomic trends, we create effective data-driven models that enhance understanding of real estate market dynamics.</p>
-      <a href="contact.html" class="btn-text">Discuss This Service →</a>
+      <p class="section-text" style="max-width:100%">Allocation and regime tooling — hierarchical risk parity, hidden-Markov regime detection — comes from the same validated toolkit as everything else. When a regime-timing overlay failed its test, we published that too: the factor is real, the timing of it is not.</p>
+      <a href="research.html" class="btn-text">See It in the Ledger →</a>
     </div>
   </div>
 </section>
 
-<!-- SERVICE 3 -->
+<!-- CAPABILITY 3: REAL-ASSET RISK -->
 <section class="section-deeper">
   <div class="container grid-2col">
     <div class="reveal">
-      <p class="section-eyebrow">Service 03</p>
-      <h2 class="section-title">Custom Quantitative Frameworks</h2>
+      <p class="section-eyebrow">Capability 03</p>
+      <h2 class="section-title">Real-Asset Risk Analytics</h2>
       <div class="section-line"></div>
-      <p class="section-text" style="max-width:100%">Our quantitative finance experts create customized models that support scenario analysis, risk management, and optimization. We apply sophisticated algorithms and statistical analysis to provide actionable insights across diverse financial instruments.</p>
+      <p class="section-text" style="max-width:100%">Our Hestia framework reads property inspection and disclosure documents, extracts defect evidence, and simulates full repair-budget distributions by Monte Carlo — with copula-based tail dependence, because a house with foundation trouble tends to have correlated problems, and independent draws understate exactly the tail a buyer cares about.</p>
       <br>
-      <p class="section-text" style="max-width:100%">Each framework is tailored to specific research objectives, combining mathematical rigor with practical applicability to address the unique challenges of modern financial markets.</p>
-      <a href="contact.html" class="btn-text">Discuss This Service →</a>
+      <p class="section-text" style="max-width:100%">The framework's defining feature is honesty under thin evidence: coverage scoring measures how much of the document set actually supports the estimate, and when coverage is low the reported uncertainty widens instead of faking precision.</p>
+      <a href="research.html" class="btn-text">See It in the Ledger →</a>
     </div>
     <div class="about-visual reveal" style="height:400px">
-      <div class="about-graphic" style="display:flex;align-items:center;justify-content:center">
-        <svg viewBox="0 0 200 200" width="200" height="200" style="opacity:0.4">
-          <circle cx="100" cy="100" r="80" fill="none" stroke="#D4B87A" stroke-width="0.5"/>
-          <circle cx="100" cy="100" r="55" fill="none" stroke="#D4B87A" stroke-width="0.5"/>
-          <circle cx="100" cy="100" r="30" fill="none" stroke="#D4B87A" stroke-width="0.5"/>
-          <circle cx="100" cy="100" r="8" fill="#D4B87A" opacity="0.3"/>
-          <line x1="100" y1="20" x2="100" y2="180" stroke="#D4B87A" stroke-width="0.3"/>
-          <line x1="20" y1="100" x2="180" y2="100" stroke="#D4B87A" stroke-width="0.3"/>
-          <line x1="43" y1="43" x2="157" y2="157" stroke="#D4B87A" stroke-width="0.3"/>
-          <line x1="157" y1="43" x2="43" y2="157" stroke="#D4B87A" stroke-width="0.3"/>
+      <div class="schematic" style="height:100%;display:flex;flex-direction:column;justify-content:center">
+        <svg viewBox="0 0 440 210" role="img" aria-label="Schematic of a Monte Carlo repair budget distribution fan widening from documents to a percentile band">
+          <g font-family="Georgia, serif" font-size="10" fill="#9A917E" letter-spacing="1">
+            <text x="8" y="104">DOCUMENTS</text>
+          </g>
+          <path d="M100 100 C 200 100, 240 40, 420 24" stroke="#D4B87A" stroke-width="0.6" opacity="0.25" fill="none"/>
+          <path d="M100 100 C 200 100, 240 70, 420 62" stroke="#D4B87A" stroke-width="0.6" opacity="0.4" fill="none"/>
+          <path d="M100 100 C 200 100, 240 100, 420 100" stroke="#D4B87A" stroke-width="1.2" opacity="0.8" fill="none"/>
+          <path d="M100 100 C 200 100, 240 130, 420 138" stroke="#D4B87A" stroke-width="0.6" opacity="0.4" fill="none"/>
+          <path d="M100 100 C 200 100, 240 160, 420 176" stroke="#D4B87A" stroke-width="0.6" opacity="0.25" fill="none"/>
+          <g font-family="Georgia, serif" font-size="9" fill="#6B6358" letter-spacing="1">
+            <text x="420" y="20" text-anchor="end">P95</text>
+            <text x="420" y="58" text-anchor="end">P75</text>
+            <text x="420" y="96" text-anchor="end">P50</text>
+            <text x="420" y="152" text-anchor="end">P25</text>
+            <text x="420" y="190" text-anchor="end">P05</text>
+          </g>
+          <line x1="240" y1="20" x2="240" y2="190" stroke="#CE9B93" stroke-width="0.5" opacity="0.35" stroke-dasharray="3 3"/>
+          <text x="240" y="205" font-family="Georgia, serif" font-size="9" fill="#CE9B93" text-anchor="middle" letter-spacing="1" opacity="0.8">LOW COVERAGE → BAND WIDENS</text>
         </svg>
-        <span class="about-graphic-label">Quant Framework — Multi-Variable</span>
+        <span class="schematic-label">Schematic — Monte Carlo Budget Fan (Illustrative Geometry, Not Data)</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="section-dark text-center" style="padding:100px 60px">
-  <div class="container reveal">
-    <h2 class="section-title">Ready to Explore?</h2>
-    <div class="section-line mx-auto"></div>
-    <p class="section-text mx-auto text-center" style="margin-bottom:40px">Contact us to discuss how our research and models can inform your work.</p>
-    <a href="contact.html" class="btn-primary">Get in Touch</a>
+<!-- CAPABILITY 4: AUTOMATION -->
+<section class="section-dark">
+  <div class="container" style="max-width:800px">
+    <div class="reveal text-center">
+      <p class="section-eyebrow">Capability 04</p>
+      <h2 class="section-title">Research Automation &amp; Delivery</h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-text mx-auto text-center" style="max-width:680px">Research that only runs when someone remembers to run it isn't a system. Our infrastructure operates continuously in the cloud: market briefings generated before the open and after the close, twice-daily discovery scans across a ~200-name watchlist, portfolio telemetry with daily snapshots, and automated report delivery. The research desk produces bilingual English–Chinese reports — every thesis with an explicit bull case, bear case, house view, and pre-registered kill-triggers, every claim cited to its evidence.</p>
+    </div>
   </div>
 </section>
 
+<!-- DISCLAIMER -->
 <div class="disclaimer reveal">
-  <p>Euphratica Strategy operates solely as a research and development entity. We do not provide investment advisory services or engage in securities trading.</p>
+  <p>Euphratica Strategy operates solely as a research and development entity. We do not provide investment advice, advisory services, or engage in securities trading for others. Diagrams on this page are method schematics, not representations of data or results.</p>
 </div>
 
+<!-- CTA -->
+<section class="section-deeper text-center" style="padding:100px 60px">
+  <div class="container reveal">
+    <h2 class="section-title">Discuss the Methods</h2>
+    <div class="section-line mx-auto"></div>
+    <p class="section-text mx-auto text-center" style="margin-bottom:40px">Institutions, researchers, and practitioners are welcome to dig into any of it — the machinery holds up to questions.</p>
+    <a href="contact.html" class="btn-primary">Contact Us</a>
+  </div>
+</section>
+
 <footer>
-  <span class="footer-brand">© 2025 Euphratica Strategy</span>
-  <span class="footer-tagline">Quantitative Research & Predictive Analytics</span>
+  <span class="footer-brand">© 2026 Euphratica Strategy</span>
+  <span class="footer-tagline">Independent Quantitative Research</span>
   <ul class="footer-links">
     <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
+    <li><a href="services.html">Capabilities</a></li>
+    <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
 </footer>
