@@ -1057,6 +1057,48 @@ footer {
   .record-stats .stat-value { font-size: 32px; }
 }
 
+/* ===== TWO-PRACTICE SPLIT (home) ===== */
+.practice-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  max-width: 1100px;
+  margin: 72px auto 0;
+}
+.practice-panel {
+  background: var(--navy-light);
+  padding: 56px 48px;
+  border-top: 1px solid rgba(212,184,122,0.4);
+}
+.practice-panel .practice-kicker {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  margin-bottom: 18px;
+}
+.practice-panel h3 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+.practice-panel p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+.practice-panel .btn-text { margin-top: 22px; }
+@media (max-width: 900px) {
+  .practice-split { grid-template-columns: 1fr; }
+  .practice-panel { padding: 44px 32px; }
+}
+
+/* ===== CONFIDENTIAL CLIENT-WORK STATUS TAG ===== */
+.status-client  { border-color: rgba(232,207,160,0.45); color: #E8CFA0; }
+
 /* ===== RECORD CHART ===== */
 .record-chart {
   max-width: 900px;
