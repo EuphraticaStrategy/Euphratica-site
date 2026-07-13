@@ -40,6 +40,7 @@
     <li><a href="services.html">Capabilities</a></li>
     <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="zh/index.html" class="lang-link" lang="zh-CN">中文</a></li>
   </ul>
   <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
     <span></span><span></span>
@@ -54,6 +55,7 @@
     <li><a href="services.html">Capabilities</a></li>
     <li><a href="research.html">Research</a></li>
     <li><a href="contact.html">Contact</a></li>
+    <li><a href="zh/index.html" class="lang-link" lang="zh-CN">中文</a></li>
   </ul>
 </div>
 
@@ -270,8 +272,28 @@
   </div>
 </section>
 
-<!-- WE PUBLISH OUR NULLS -->
+<!-- THE RECORD -->
 <section class="section-dark">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-eyebrow">The Record</p>
+      <h2 class="section-title">Published With the Same Candor — Wins Included</h2>
+      <div class="section-line mx-auto"></div>
+      <p class="section-text mx-auto text-center">A ledger that listed only failures would be false modesty. The flagship book is having an exceptional run — reported with the same precision we apply to the entries that died.</p>
+    </div>
+    <div class="record-stats reveal">
+      <div class="stat-item"><span class="stat-value">+88%</span><span class="stat-label">Euphratica Paper Book · Since Mar 2026</span></div>
+      <div class="stat-item"><span class="stat-value">+10%</span><span class="stat-label">S&amp;P 500 · Same Period</span></div>
+      <div class="stat-item"><span class="stat-value">≈6%</span><span class="stat-label">Max Drawdown · June Shock</span></div>
+      <div class="stat-item"><span class="stat-value">60</span><span class="stat-label">Open Positions · Marked Daily</span></div>
+    </div>
+    <div class="record-chart reveal" id="record-chart" data-lang="en"></div>
+    <p class="section-text record-note reveal">The Euphratica engine's live paper portfolio has compounded <span class="metric">+88%</span> since its March 2026 inception, against <span class="metric">+10%</span> for the S&amp;P 500 — and held its gains through the June 2026 geopolitical shock with a maximum drawdown near 6%. Unfunded paper portfolio, simulated fills, margin-enabled, marked to market daily. When the run ends or the edge decays, that update will appear here with the same numbers-first candor.</p>
+  </div>
+</section>
+
+<!-- WE PUBLISH OUR NULLS -->
+<section class="section-deeper">
   <div class="container">
     <div class="text-center reveal">
       <p class="section-eyebrow">The Uncommon Part</p>
@@ -296,9 +318,26 @@
   </div>
 </section>
 
+<!-- ADVISORY -->
+<section class="section-dark text-center">
+  <div class="container reveal">
+    <p class="section-eyebrow">Beyond the Lab</p>
+    <h2 class="section-title">Cross-Border Growth Advisory</h2>
+    <div class="section-line mx-auto"></div>
+    <p class="section-text mx-auto text-center">Research is how we think; advisory is how we help. Euphratica advises companies making the hardest move in business — entering a market where the language, the regulation, and the business culture are not their own. Engagements to date run in both directions across the Pacific: overseas companies putting down roots in the United States, and American companies building abroad — including analytical support for IPO road shows.</p>
+    <div class="advisory-badges">
+      <span>Market Entry · Both Directions</span>
+      <span>IPO Road-Show Analytics</span>
+      <span>Representation &amp; Negotiation</span>
+      <span>English / 中文</span>
+    </div>
+    <a href="services.html#advisory" class="btn-primary">The Advisory Practice</a>
+  </div>
+</section>
+
 <!-- DISCLAIMER -->
 <div class="disclaimer reveal">
-  <p>Euphratica Strategy operates solely as a research and development entity. We do not provide investment advice, advisory services, or engage in securities trading for others. All performance figures on this site come from simulated backtests or unfunded paper forward tests; they are research outputs presented for methodological transparency, not investment results, and do not predict future performance.</p>
+  <p>Euphratica Strategy is an independent research and strategic-advisory firm. We do not provide investment advice, we are not an investment adviser or broker-dealer, and we do not trade securities for others; our advisory work concerns corporate strategy, market entry, and cross-border operations. All performance figures on this site come from simulated backtests or unfunded paper forward tests; they are research outputs presented for methodological transparency, not investment results, and do not predict future performance.</p>
 </div>
 
 <!-- CONTACT CTA -->
@@ -325,7 +364,7 @@
 <!-- FOOTER -->
 <footer>
   <span class="footer-brand">© 2026 Euphratica Strategy</span>
-  <span class="footer-tagline">Independent Quantitative Research</span>
+  <span class="footer-tagline">Quantitative Research · Cross-Border Advisory</span>
   <ul class="footer-links">
     <li><a href="about.html">About</a></li>
     <li><a href="services.html">Capabilities</a></li>
@@ -335,5 +374,7 @@
 </footer>
 
 <script src="main.js"></script>
+<script src="record-data.js"></script>
+<script src="record-chart.js"></script>
 </body>
 </html>

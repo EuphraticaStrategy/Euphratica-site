@@ -993,3 +993,96 @@ footer {
   .research-stat { text-align: left; max-width: none; }
   .principle { grid-template-columns: 44px 1fr; gap: 18px; }
 }
+
+/* ===== LANGUAGE LINK ===== */
+.nav-links .lang-link { border: 1px solid var(--line); padding: 5px 14px; }
+.nav-links .lang-link:hover { border-color: var(--gold-dim); }
+
+/* ===== WIN CARD + RECORD SECTION ===== */
+.win-card {
+  background: var(--navy-light);
+  padding: 44px 40px;
+  border-top: 1px solid rgba(212,184,122,0.5);
+}
+.win-card .win-kicker {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+.win-card h3 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+.win-card p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  font-weight: 300;
+}
+.record-stats {
+  display: flex;
+  justify-content: center;
+  gap: 64px;
+  flex-wrap: wrap;
+  margin: 56px 0 48px;
+}
+.record-stats .stat-value { font-size: 44px; }
+.record-stats .stat-item { text-align: center; }
+.record-note { max-width: 720px; margin: 0 auto; text-align: center; }
+
+/* ===== ADVISORY BAND ===== */
+.advisory-badges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  margin: 36px 0 40px;
+}
+.advisory-badges span {
+  font-size: 12px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  border: 1px solid var(--line);
+  padding: 8px 18px;
+}
+
+@media (max-width: 900px) {
+  .record-stats { gap: 32px; }
+  .record-stats .stat-value { font-size: 32px; }
+}
+
+/* ===== RECORD CHART ===== */
+.record-chart {
+  max-width: 900px;
+  margin: 0 auto 44px;
+  border: 1px solid var(--line);
+  background: var(--navy);
+  padding: 26px 24px 12px;
+  position: relative;
+}
+.rc-tooltip {
+  position: absolute;
+  background: rgba(8,12,26,0.96);
+  border: 1px solid var(--line);
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  line-height: 1.6;
+  padding: 10px 14px;
+  pointer-events: none;
+  min-width: 150px;
+}
+.rc-tooltip b { color: var(--gold); font-weight: 400; }
+.rc-note {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 14px 0 6px;
+}
