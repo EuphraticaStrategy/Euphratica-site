@@ -917,6 +917,57 @@ footer {
   color: var(--text-muted);
 }
 
+/* ===== PROGRAM TIMELINE ===== */
+.timeline {
+  max-width: 760px;
+  margin: 72px auto 0;
+  position: relative;
+  padding-left: 44px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, rgba(212,184,122,0.35) 8%, rgba(212,184,122,0.35) 92%, transparent);
+}
+.timeline-entry { position: relative; padding-bottom: 52px; }
+.timeline-entry:last-child { padding-bottom: 0; }
+.timeline-entry::before {
+  content: '';
+  position: absolute;
+  left: -41px;
+  top: 7px;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  border: 1px solid var(--gold-dim);
+  background: var(--navy-deep);
+}
+.timeline-entry.milestone::before { background: var(--gold); border-color: var(--gold); }
+.timeline-date {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold-dim);
+  margin-bottom: 10px;
+}
+.timeline-entry h4 {
+  font-family: 'Libre Baskerville', serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+.timeline-entry p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  font-weight: 300;
+  max-width: 640px;
+}
+
 /* ===== INLINE METRIC EMPHASIS ===== */
 .metric { color: var(--gold); font-style: normal; }
 .footnote {
